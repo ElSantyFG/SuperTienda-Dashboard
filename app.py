@@ -30,14 +30,14 @@ df['Dias Calculados'] = (fecha_env - fecha_ped).dt.days
 # c) Crear columna para calcular el valor unitario
 df['Valor Unitario'] = df['Ventas'] / df['Cantidad']
 
-st.subheader("✅ Actividades Previas Completadas")
+st.subheader("Actividades Previas Completadas")
 st.markdown("""
-- 📅 Formatos de fecha actualizados a `YYYY-MM-DD`.
-- ⏱️ Tiempo transcurrido calculado en la columna `Dias Calculados`.
-- 💰 Valor unitario calculado en la columna `Valor Unitario`.
+- Formatos de fecha actualizados a `YYYY-MM-DD`.
+- Tiempo transcurrido calculado en la columna `Dias Calculados`.
+- Valor unitario calculado en la columna `Valor Unitario`.
 """)
 
-with st.expander("👀 Ver Muestra de Datos Procesados"):
+with st.expander("Ver Muestra de Datos Procesados"):
     st.dataframe(df[['Id. de la fila', 'Fecha del pedido', 'Fecha de envío', 'Dias Calculados', 'Ventas', 'Cantidad', 'Valor Unitario']].head(10))
 
 # 3. CONFIGURACIÓN DE DIMENSIONES Y FUNCIONES AUXILIARES
